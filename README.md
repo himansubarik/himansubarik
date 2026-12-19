@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @himansubarik
 - 👀 I’m interested in Web app devlopment
 - 🌱 I’m currently learning React and Native React
-- 💞️ I’m looking to collaborate on ...
+- 💞️ Devloping machine learning project
 - 📫 How to reach me ...
 
 <!---
